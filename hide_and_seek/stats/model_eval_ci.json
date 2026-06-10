@@ -1,0 +1,105 @@
+{
+  "agent": "seeker0",
+  "method": "deterministic policy rollout vs frozen baseline opponents",
+  "results": [
+    {
+      "checkpoint": "ppo_seeker0_50000.zip",
+      "eval_episodes": 300,
+      "seeker_strength": 0.1833,
+      "seeker_strength_ci95": [
+        0.1395,
+        0.2271
+      ],
+      "seeker_eval_reward_mean": 2.443,
+      "seeker_eval_reward_ci95": [
+        1.526,
+        3.361
+      ],
+      "seeker_eval_steps_mean": 853.61,
+      "seeker_eval_steps_ci95": [
+        838.95,
+        868.26
+      ],
+      "seeker_eval_caught_mean": 1.56,
+      "seeker_eval_caught_ci95": [
+        1.45,
+        1.67
+      ],
+      "compat_metrics": {
+        "seeker_strength": 0.1167,
+        "hider_strength": 0.8833,
+        "seeker_frozen_opponent_score": 0.1167,
+        "seeker_eval_reward_mean": 1.201,
+        "seeker_eval_steps_mean": 867.96,
+        "seeker_eval_caught_mean": 1.48,
+        "eval_episodes": 300
+      }
+    },
+    {
+      "checkpoint": "ppo_seeker0_500000.zip",
+      "eval_episodes": 300,
+      "seeker_strength": 0.2,
+      "seeker_strength_ci95": [
+        0.1547,
+        0.2453
+      ],
+      "seeker_eval_reward_mean": 2.973,
+      "seeker_eval_reward_ci95": [
+        2.036,
+        3.91
+      ],
+      "seeker_eval_steps_mean": 836.15,
+      "seeker_eval_steps_ci95": [
+        817.95,
+        854.35
+      ],
+      "seeker_eval_caught_mean": 1.65,
+      "seeker_eval_caught_ci95": [
+        1.54,
+        1.75
+      ],
+      "compat_metrics": {
+        "seeker_strength": 0.22,
+        "hider_strength": 0.78,
+        "seeker_frozen_opponent_score": 0.22,
+        "seeker_eval_reward_mean": 3.257,
+        "seeker_eval_steps_mean": 816.83,
+        "seeker_eval_caught_mean": 1.64,
+        "eval_episodes": 300
+      }
+    },
+    {
+      "checkpoint": "ppo_seeker0_final.zip",
+      "eval_episodes": 300,
+      "seeker_strength": 0.2167,
+      "seeker_strength_ci95": [
+        0.17,
+        0.2633
+      ],
+      "seeker_eval_reward_mean": 3.043,
+      "seeker_eval_reward_ci95": [
+        2.063,
+        4.024
+      ],
+      "seeker_eval_steps_mean": 827.74,
+      "seeker_eval_steps_ci95": [
+        808.62,
+        846.85
+      ],
+      "seeker_eval_caught_mean": 1.59,
+      "seeker_eval_caught_ci95": [
+        1.48,
+        1.7
+      ],
+      "compat_metrics": {
+        "seeker_strength": 0.2033,
+        "hider_strength": 0.7967,
+        "seeker_frozen_opponent_score": 0.2033,
+        "seeker_eval_reward_mean": 2.908,
+        "seeker_eval_steps_mean": 830.71,
+        "seeker_eval_caught_mean": 1.61,
+        "eval_episodes": 300
+      }
+    }
+  ]
+}
